@@ -1,0 +1,14 @@
+
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+data/
+
+artifacts/
+.env
+.vscode/
+.idea/
+
+.DS_Store
